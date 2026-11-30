@@ -1,4 +1,14 @@
 {
+ "LE.VM.2.1.r6-02200-genericarmv8-64.0": {
+  "tag": "LE.VM.2.1.r6-02200-genericarmv8-64.0",
+  "project": "le_manifest",
+  "date": "2026-11-30T05:35:13.000+00:00"
+ },
+ "AU_LINUX_EMBEDDED_LE.VM.2.1.R6_TARGET_ALL.01.854.022": {
+  "tag": "AU_LINUX_EMBEDDED_LE.VM.2.1.R6_TARGET_ALL.01.854.022",
+  "project": "le_manifest",
+  "date": "2026-11-30T05:34:57.000+00:00"
+ },
  "LE.UM.7.3.1.r2-06900-genericarmv8-64.0": {
   "tag": "LE.UM.7.3.1.r2-06900-genericarmv8-64.0",
   "project": "le_manifest",
