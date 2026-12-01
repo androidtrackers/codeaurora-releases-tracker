@@ -26899,6 +26899,26 @@
   "project": "la_platform",
   "date": "2011-09-29T09:03:59.000-07:00"
  },
+ "LA.QISI.16.0.r1-06500-qssi.0": {
+  "tag": "LA.QISI.16.0.r1-06500-qssi.0",
+  "project": "la_system",
+  "date": "2026-12-01T15:27:48.000+00:00"
+ },
+ "AU_LINUX_ANDROID_LA.QISI.16.0.R1.11.00.00.1400.065": {
+  "tag": "AU_LINUX_ANDROID_LA.QISI.16.0.R1.11.00.00.1400.065",
+  "project": "la_system",
+  "date": "2026-12-01T15:27:26.000+00:00"
+ },
+ "LA.QISI.15.0.r1-06600-qssi.0": {
+  "tag": "LA.QISI.15.0.r1-06600-qssi.0",
+  "project": "la_system",
+  "date": "2026-12-01T15:27:03.000+00:00"
+ },
+ "AU_LINUX_ANDROID_LA.QISI.15.0.R1.11.00.00.1330.066": {
+  "tag": "AU_LINUX_ANDROID_LA.QISI.15.0.R1.11.00.00.1330.066",
+  "project": "la_system",
+  "date": "2026-12-01T15:26:43.000+00:00"
+ },
  "LA.QISI.17.0.r1-04900-qssi.0": {
   "tag": "LA.QISI.17.0.r1-04900-qssi.0",
   "project": "la_system",
@@ -44503,6 +44523,16 @@
   "tag": "AU_LINUX_ANDROID_LA.QSSI.11.0.R1.11.00.00.668.056",
   "project": "la_system",
   "date": "2020-09-16T02:55:57.000-07:00"
+ },
+ "LA.VENDOR.15.4.7.r1-05900-pakala.QISI16.0": {
+  "tag": "LA.VENDOR.15.4.7.r1-05900-pakala.QISI16.0",
+  "project": "la_vendor",
+  "date": "2026-12-01T15:24:30.000+00:00"
+ },
+ "AU_LINUX_ANDROID_LA.VENDOR.15.4.7.R1.11.00.00.1466.059": {
+  "tag": "AU_LINUX_ANDROID_LA.VENDOR.15.4.7.R1.11.00.00.1466.059",
+  "project": "la_vendor",
+  "date": "2026-12-01T15:24:10.000+00:00"
  },
  "LA.VENDOR.16.2.6.r1-12500-kaanapali.QISI17.0": {
   "tag": "LA.VENDOR.16.2.6.r1-12500-kaanapali.QISI17.0",
