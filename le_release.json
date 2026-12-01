@@ -1,4 +1,14 @@
 {
+ "LV.AU.0.5.0.c1-05000-qtiquingvm.0": {
+  "tag": "LV.AU.0.5.0.c1-05000-qtiquingvm.0",
+  "project": "le_manifest",
+  "date": "2026-12-01T17:08:31.000+00:00"
+ },
+ "AU_LINUX_EMBEDDED_LV.AU.0.5.0.C1_TARGET_ALL.01.766.050": {
+  "tag": "AU_LINUX_EMBEDDED_LV.AU.0.5.0.C1_TARGET_ALL.01.766.050",
+  "project": "le_manifest",
+  "date": "2026-12-01T17:08:16.000+00:00"
+ },
  "LE.VM.1.0.r4-03700-genericarmv8-64.0": {
   "tag": "LE.VM.1.0.r4-03700-genericarmv8-64.0",
   "project": "le_manifest",
