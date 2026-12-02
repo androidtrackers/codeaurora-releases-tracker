@@ -1,4 +1,49 @@
 {
+ "android-security-17.0.0_r4": {
+  "tag": "android-security-17.0.0_r4",
+  "project": "la_platform",
+  "date": "2026-12-01T21:42:58.000+00:00"
+ },
+ "android-security-16.0.0_r11": {
+  "tag": "android-security-16.0.0_r11",
+  "project": "la_platform",
+  "date": "2026-12-01T21:41:45.000+00:00"
+ },
+ "android-security-15.0.0_r20": {
+  "tag": "android-security-15.0.0_r20",
+  "project": "la_platform",
+  "date": "2026-12-01T21:40:24.000+00:00"
+ },
+ "android-security-14.0.0_r32": {
+  "tag": "android-security-14.0.0_r32",
+  "project": "la_platform",
+  "date": "2026-12-01T21:38:53.000+00:00"
+ },
+ "android-platform-15.0.0_r23": {
+  "tag": "android-platform-15.0.0_r23",
+  "project": "la_platform",
+  "date": "2026-12-01T21:12:56.000+00:00"
+ },
+ "android-platform-14.0.0_r34": {
+  "tag": "android-platform-14.0.0_r34",
+  "project": "la_platform",
+  "date": "2026-12-01T21:11:06.000+00:00"
+ },
+ "android-17.0.0_r2": {
+  "tag": "android-17.0.0_r2",
+  "project": "la_platform",
+  "date": "2026-12-01T18:49:22.000+00:00"
+ },
+ "android-platform-15.0.0_r22": {
+  "tag": "android-platform-15.0.0_r22",
+  "project": "la_platform",
+  "date": "2026-12-01T10:33:34.000-08:00"
+ },
+ "android-platform-14.0.0_r33": {
+  "tag": "android-platform-14.0.0_r33",
+  "project": "la_platform",
+  "date": "2026-12-01T10:04:19.000-08:00"
+ },
  "LAW.UM.2.1.c3-25700-SW5100.0": {
   "tag": "LAW.UM.2.1.c3-25700-SW5100.0",
   "project": "la_platform",
