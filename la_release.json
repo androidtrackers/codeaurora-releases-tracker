@@ -19,6 +19,16 @@
   "project": "la_platform",
   "date": "2026-12-03T00:41:05.000-08:00"
  },
+ "android-vts-17.2_r1": {
+  "tag": "android-vts-17.2_r1",
+  "project": "la_platform",
+  "date": "2026-12-02T23:04:50.000+00:00"
+ },
+ "android-cts-17.2_r1": {
+  "tag": "android-cts-17.2_r1",
+  "project": "la_platform",
+  "date": "2026-12-02T23:03:16.000+00:00"
+ },
  "android-security-17.0.0_r4": {
   "tag": "android-security-17.0.0_r4",
   "project": "la_platform",
