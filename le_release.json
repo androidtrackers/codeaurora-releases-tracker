@@ -1,4 +1,9 @@
 {
+ "LE.UM.7.4.1.1.c13-00500-sa525m-tele": {
+  "tag": "LE.UM.7.4.1.1.c13-00500-sa525m-tele",
+  "project": "le_manifest",
+  "date": "2026-12-03T02:10:33.000-08:00"
+ },
  "AU_LINUX_EMBEDDED_LE.UM.7.4.1.1.C13_TARGET_ALL.01.859.005": {
   "tag": "AU_LINUX_EMBEDDED_LE.UM.7.4.1.1.C13_TARGET_ALL.01.859.005",
   "project": "le_manifest",
