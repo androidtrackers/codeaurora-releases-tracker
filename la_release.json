@@ -1,4 +1,14 @@
 {
+ "LA.UM.8.2.1.c25-14700-sdm660.0": {
+  "tag": "LA.UM.8.2.1.c25-14700-sdm660.0",
+  "project": "la_platform",
+  "date": "2026-12-03T01:09:31.000-08:00"
+ },
+ "AU_LINUX_ANDROID_LA.UM.8.2.1.C25.10.00.00.836.147": {
+  "tag": "AU_LINUX_ANDROID_LA.UM.8.2.1.C25.10.00.00.836.147",
+  "project": "la_platform",
+  "date": "2026-12-03T00:41:05.000-08:00"
+ },
  "android-security-17.0.0_r4": {
   "tag": "android-security-17.0.0_r4",
   "project": "la_platform",

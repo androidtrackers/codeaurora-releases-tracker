@@ -1,4 +1,9 @@
 {
+ "AU_LINUX_EMBEDDED_LE.UM.7.4.1.1.C13_TARGET_ALL.01.859.005": {
+  "tag": "AU_LINUX_EMBEDDED_LE.UM.7.4.1.1.C13_TARGET_ALL.01.859.005",
+  "project": "le_manifest",
+  "date": "2026-12-03T01:51:25.000-08:00"
+ },
  "LE.UM.3.2.1.c9-07600-sa415m": {
   "tag": "LE.UM.3.2.1.c9-07600-sa415m",
   "project": "le_manifest",
