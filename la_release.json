@@ -44629,6 +44629,16 @@
   "project": "la_system",
   "date": "2020-09-16T02:55:57.000-07:00"
  },
+ "LA.VENDOR.15.4.3.r1-02600-KAILUA.QISI15.0": {
+  "tag": "LA.VENDOR.15.4.3.r1-02600-KAILUA.QISI15.0",
+  "project": "la_vendor",
+  "date": "2026-12-05T16:17:18.000+00:00"
+ },
+ "AU_LINUX_ANDROID_LA.VENDOR.15.4.3.R1.13.00.00.1297.026": {
+  "tag": "AU_LINUX_ANDROID_LA.VENDOR.15.4.3.R1.13.00.00.1297.026",
+  "project": "la_vendor",
+  "date": "2026-12-05T16:16:59.000+00:00"
+ },
  "LA_AU.VENDOR.14.0.0.r2-15600-gen3meta.0": {
   "tag": "LA_AU.VENDOR.14.0.0.r2-15600-gen3meta.0",
   "project": "la_vendor",

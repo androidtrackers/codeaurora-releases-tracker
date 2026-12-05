@@ -1,4 +1,14 @@
 {
+ "LE.UM.6.3.3.r5-01800-genericarmv8-64.0": {
+  "tag": "LE.UM.6.3.3.r5-01800-genericarmv8-64.0",
+  "project": "le_manifest",
+  "date": "2026-12-05T16:14:40.000+00:00"
+ },
+ "AU_LINUX_EMBEDDED_LE.UM.6.3.3.R5_TARGET_ALL.01.682.018": {
+  "tag": "AU_LINUX_EMBEDDED_LE.UM.6.3.3.R5_TARGET_ALL.01.682.018",
+  "project": "le_manifest",
+  "date": "2026-12-05T16:14:24.000+00:00"
+ },
  "LE.UM.4.1.1.1-51300-sa515m": {
   "tag": "LE.UM.4.1.1.1-51300-sa515m",
   "project": "le_manifest",
