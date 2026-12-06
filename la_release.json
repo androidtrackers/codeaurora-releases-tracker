@@ -1,4 +1,14 @@
 {
+ "studio-2026.2.3-rc02": {
+  "tag": "studio-2026.2.3-rc02",
+  "project": "la_platform",
+  "date": "2026-12-04T15:28:09.000-08:00"
+ },
+ "studio-2026.2.2-patch02": {
+  "tag": "studio-2026.2.2-patch02",
+  "project": "la_platform",
+  "date": "2026-12-04T15:20:18.000-08:00"
+ },
  "LA.UM.12.2.1.c26-01900-sdm660.0": {
   "tag": "LA.UM.12.2.1.c26-01900-sdm660.0",
   "project": "la_platform",
