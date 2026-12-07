@@ -44659,6 +44659,16 @@
   "project": "la_system",
   "date": "2020-09-16T02:55:57.000-07:00"
  },
+ "LA.VENDOR.15.4.0.r1-22500-pakala.QSSI16.0": {
+  "tag": "LA.VENDOR.15.4.0.r1-22500-pakala.QSSI16.0",
+  "project": "la_vendor",
+  "date": "2026-12-07T16:25:05.000+00:00"
+ },
+ "AU_LINUX_ANDROID_LA.VENDOR.15.4.0.R1.11.00.00.1168.225": {
+  "tag": "AU_LINUX_ANDROID_LA.VENDOR.15.4.0.R1.11.00.00.1168.225",
+  "project": "la_vendor",
+  "date": "2026-12-07T16:24:44.000+00:00"
+ },
  "LA.VENDOR.15.4.1.r1-13100-WAIPIO.QSSI16.0": {
   "tag": "LA.VENDOR.15.4.1.r1-13100-WAIPIO.QSSI16.0",
   "project": "la_vendor",
