@@ -1,4 +1,9 @@
 {
+ "AU_LINUX_EMBEDDED_LY.AU.0.3.0_TARGET_ALL.01.832.081": {
+  "tag": "AU_LINUX_EMBEDDED_LY.AU.0.3.0_TARGET_ALL.01.832.081",
+  "project": "le_manifest",
+  "date": "2026-12-07T10:34:34.000-08:00"
+ },
  "LE.VM.1.0.r1-12100-genericarmv8-64.0": {
   "tag": "LE.VM.1.0.r1-12100-genericarmv8-64.0",
   "project": "le_manifest",
