@@ -1,4 +1,14 @@
 {
+ "CHSS.LNX_FSL.5.4.1-01500-QCAAUTOHOSTHZ": {
+  "tag": "CHSS.LNX_FSL.5.4.1-01500-QCAAUTOHOSTHZ",
+  "project": "le_manifest",
+  "date": "2026-12-06T20:37:17.000-08:00"
+ },
+ "AU_LINUX_EMBEDDED_CHSS.LNX_FSL.5.4.1_TARGET_ALL.01.821.015": {
+  "tag": "AU_LINUX_EMBEDDED_CHSS.LNX_FSL.5.4.1_TARGET_ALL.01.821.015",
+  "project": "le_manifest",
+  "date": "2026-12-06T20:23:30.000-08:00"
+ },
  "LE.UM.6.3.3.r5-01800-genericarmv8-64.0": {
   "tag": "LE.UM.6.3.3.r5-01800-genericarmv8-64.0",
   "project": "le_manifest",
