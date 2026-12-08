@@ -26994,6 +26994,21 @@
   "project": "la_platform",
   "date": "2011-09-29T09:03:59.000-07:00"
  },
+ "AU_LINUX_ANDROID_LA_AU.QSSI.14.1.1.R1.11.00.00.1395.045": {
+  "tag": "AU_LINUX_ANDROID_LA_AU.QSSI.14.1.1.R1.11.00.00.1395.045",
+  "project": "la_system",
+  "date": "2026-12-08T11:50:54.000-08:00"
+ },
+ "LA.QSSI.14.0.r1-25900-qssi.0": {
+  "tag": "LA.QSSI.14.0.r1-25900-qssi.0",
+  "project": "la_system",
+  "date": "2026-12-08T17:25:09.000+00:00"
+ },
+ "AU_LINUX_ANDROID_LA.QSSI.14.0.R1.14.00.00.1001.259.00": {
+  "tag": "AU_LINUX_ANDROID_LA.QSSI.14.0.R1.14.00.00.1001.259.00",
+  "project": "la_system",
+  "date": "2026-12-08T17:24:49.000+00:00"
+ },
  "LA.QSSI.16.0.r4-05700-qssi.0": {
   "tag": "LA.QSSI.16.0.r4-05700-qssi.0",
   "project": "la_system",
@@ -44688,6 +44703,21 @@
   "tag": "AU_LINUX_ANDROID_LA.QSSI.11.0.R1.11.00.00.668.056",
   "project": "la_system",
   "date": "2020-09-16T02:55:57.000-07:00"
+ },
+ "LA.VENDOR.16.2.6.r1-12502-kaanapali.QISI17.0": {
+  "tag": "LA.VENDOR.16.2.6.r1-12502-kaanapali.QISI17.0",
+  "project": "la_vendor",
+  "date": "2026-12-08T18:17:22.000+00:00"
+ },
+ "LA.VENDOR.14.3.11.r1-09100-ALISO.0": {
+  "tag": "LA.VENDOR.14.3.11.r1-09100-ALISO.0",
+  "project": "la_vendor",
+  "date": "2026-12-08T17:25:44.000+00:00"
+ },
+ "AU_LINUX_ANDROID_LA.VENDOR.14.3.11.R1.11.00.00.1327.091": {
+  "tag": "AU_LINUX_ANDROID_LA.VENDOR.14.3.11.R1.11.00.00.1327.091",
+  "project": "la_vendor",
+  "date": "2026-12-08T17:25:26.000+00:00"
  },
  "LA.VENDOR.1.0.c25-04400-WAIPIO.QSSI13c31.0": {
   "tag": "LA.VENDOR.1.0.c25-04400-WAIPIO.QSSI13c31.0",
