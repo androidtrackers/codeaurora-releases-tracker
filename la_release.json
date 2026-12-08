@@ -44659,6 +44659,11 @@
   "project": "la_system",
   "date": "2020-09-16T02:55:57.000-07:00"
  },
+ "AU_LINUX_ANDROID_LA.VENDOR.1.0.C26.13.00.00.1472.031": {
+  "tag": "AU_LINUX_ANDROID_LA.VENDOR.1.0.C26.13.00.00.1472.031",
+  "project": "la_vendor",
+  "date": "2026-12-08T01:49:37.000-08:00"
+ },
  "LA.VENDOR.15.4.0.r1-22500-pakala.QSSI16.0": {
   "tag": "LA.VENDOR.15.4.0.r1-22500-pakala.QSSI16.0",
   "project": "la_vendor",
