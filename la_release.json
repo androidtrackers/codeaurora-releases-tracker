@@ -26994,6 +26994,36 @@
   "project": "la_platform",
   "date": "2011-09-29T09:03:59.000-07:00"
  },
+ "LA.QSSI.16.0.r4-05700-qssi.0": {
+  "tag": "LA.QSSI.16.0.r4-05700-qssi.0",
+  "project": "la_system",
+  "date": "2026-12-08T10:08:34.000+00:00"
+ },
+ "AU_LINUX_ANDROID_LA.QSSI.16.0.R4.11.00.00.1413.057": {
+  "tag": "AU_LINUX_ANDROID_LA.QSSI.16.0.R4.11.00.00.1413.057",
+  "project": "la_system",
+  "date": "2026-12-08T10:08:14.000+00:00"
+ },
+ "LA.QISI.14.0.c1-04200-qssi.0": {
+  "tag": "LA.QISI.14.0.c1-04200-qssi.0",
+  "project": "la_system",
+  "date": "2026-12-08T10:07:52.000+00:00"
+ },
+ "AU_LINUX_ANDROID_LA.QISI.14.0.C1.14.00.00.1508.042": {
+  "tag": "AU_LINUX_ANDROID_LA.QISI.14.0.C1.14.00.00.1508.042",
+  "project": "la_system",
+  "date": "2026-12-08T10:07:31.000+00:00"
+ },
+ "LA.QSSI.17.0.r1-13400-qssi.0": {
+  "tag": "LA.QSSI.17.0.r1-13400-qssi.0",
+  "project": "la_system",
+  "date": "2026-12-08T09:10:10.000+00:00"
+ },
+ "AU_LINUX_ANDROID_LA.QSSI.17.0.R1.11.00.00.1421.134": {
+  "tag": "AU_LINUX_ANDROID_LA.QSSI.17.0.R1.11.00.00.1421.134",
+  "project": "la_system",
+  "date": "2026-12-08T09:09:49.000+00:00"
+ },
  "LA.QSSI.16.0.c1-08100-qssi.0": {
   "tag": "LA.QSSI.16.0.c1-08100-qssi.0",
   "project": "la_system",
@@ -44658,6 +44688,21 @@
   "tag": "AU_LINUX_ANDROID_LA.QSSI.11.0.R1.11.00.00.668.056",
   "project": "la_system",
   "date": "2020-09-16T02:55:57.000-07:00"
+ },
+ "LA.VENDOR.14.3.7.c1-13900-lanai.QSSI16.0": {
+  "tag": "LA.VENDOR.14.3.7.c1-13900-lanai.QSSI16.0",
+  "project": "la_vendor",
+  "date": "2026-12-08T10:09:34.000+00:00"
+ },
+ "AU_LINUX_ANDROID_LA.VENDOR.14.3.7.C1.11.00.00.1507.139": {
+  "tag": "AU_LINUX_ANDROID_LA.VENDOR.14.3.7.C1.11.00.00.1507.139",
+  "project": "la_vendor",
+  "date": "2026-12-08T10:09:15.000+00:00"
+ },
+ "LA.VENDOR.1.0.c26-03100-WAIPIO.QISI14c25.0": {
+  "tag": "LA.VENDOR.1.0.c26-03100-WAIPIO.QISI14c25.0",
+  "project": "la_vendor",
+  "date": "2026-12-08T02:05:15.000-08:00"
  },
  "AU_LINUX_ANDROID_LA.VENDOR.1.0.C26.13.00.00.1472.031": {
   "tag": "AU_LINUX_ANDROID_LA.VENDOR.1.0.C26.13.00.00.1472.031",
