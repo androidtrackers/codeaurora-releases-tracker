@@ -44709,6 +44709,16 @@
   "project": "la_system",
   "date": "2020-09-16T02:55:57.000-07:00"
  },
+ "LA.VENDOR.14.3.4.r1-09500-ANORAK.0": {
+  "tag": "LA.VENDOR.14.3.4.r1-09500-ANORAK.0",
+  "project": "la_vendor",
+  "date": "2026-12-09T13:04:32.000+00:00"
+ },
+ "AU_LINUX_ANDROID_LA.VENDOR.14.3.4.R1.11.00.00.1138.095": {
+  "tag": "AU_LINUX_ANDROID_LA.VENDOR.14.3.4.R1.11.00.00.1138.095",
+  "project": "la_vendor",
+  "date": "2026-12-09T13:04:11.000+00:00"
+ },
  "LA.VENDOR.16.2.6.r1-12502-kaanapali.QISI17.0": {
   "tag": "LA.VENDOR.16.2.6.r1-12502-kaanapali.QISI17.0",
   "project": "la_vendor",
