@@ -26994,6 +26994,16 @@
   "project": "la_platform",
   "date": "2011-09-29T09:03:59.000-07:00"
  },
+ "LA.QSSI.13.0.r4-04600-qssi.0": {
+  "tag": "LA.QSSI.13.0.r4-04600-qssi.0",
+  "project": "la_system",
+  "date": "2026-12-10T10:14:34.000+00:00"
+ },
+ "AU_LINUX_ANDROID_LA.QSSI.13.0.R4.11.00.00.1284.046": {
+  "tag": "AU_LINUX_ANDROID_LA.QSSI.13.0.R4.11.00.00.1284.046",
+  "project": "la_system",
+  "date": "2026-12-10T10:14:13.000+00:00"
+ },
  "LA.QSSI.13.0.c28-04900-qssi.0": {
   "tag": "LA.QSSI.13.0.c28-04900-qssi.0",
   "project": "la_system",
@@ -44728,6 +44738,16 @@
   "tag": "AU_LINUX_ANDROID_LA.QSSI.11.0.R1.11.00.00.668.056",
   "project": "la_system",
   "date": "2020-09-16T02:55:57.000-07:00"
+ },
+ "LA.VENDOR.13.2.9.r2-24000-KAILUA.QSSI16.0": {
+  "tag": "LA.VENDOR.13.2.9.r2-24000-KAILUA.QSSI16.0",
+  "project": "la_vendor",
+  "date": "2026-12-10T10:12:37.000+00:00"
+ },
+ "AU_LINUX_ANDROID_LA.VENDOR.13.2.9.R2.13.00.00.1282.240": {
+  "tag": "AU_LINUX_ANDROID_LA.VENDOR.13.2.9.R2.13.00.00.1282.240",
+  "project": "la_vendor",
+  "date": "2026-12-10T10:12:16.000+00:00"
  },
  "LA.VENDOR.14.3.11.r1-09100-NEOLA.0": {
   "tag": "LA.VENDOR.14.3.11.r1-09100-NEOLA.0",
