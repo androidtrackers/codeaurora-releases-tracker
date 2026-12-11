@@ -44779,6 +44779,16 @@
   "project": "la_system",
   "date": "2020-09-16T02:55:57.000-07:00"
  },
+ "LA.UM.9.15.2.c29-02700-KAMORTA.QISI14c26.0": {
+  "tag": "LA.UM.9.15.2.c29-02700-KAMORTA.QISI14c26.0",
+  "project": "la_vendor",
+  "date": "2026-12-11T08:01:19.000-08:00"
+ },
+ "AU_LINUX_ANDROID_LA.UM.9.15.2.C29.11.00.00.1480.027": {
+  "tag": "AU_LINUX_ANDROID_LA.UM.9.15.2.C29.11.00.00.1480.027",
+  "project": "la_vendor",
+  "date": "2026-12-11T07:47:05.000-08:00"
+ },
  "LA.VENDOR.15.4.7.r2-02100-pakala.QISI15.0": {
   "tag": "LA.VENDOR.15.4.7.r2-02100-pakala.QISI15.0",
   "project": "la_vendor",
