@@ -44779,6 +44779,16 @@
   "project": "la_system",
   "date": "2020-09-16T02:55:57.000-07:00"
  },
+ "LA_AU.VENDOR.14.0.0.2.r1-03900-sa8155_gvmq.0": {
+  "tag": "LA_AU.VENDOR.14.0.0.2.r1-03900-sa8155_gvmq.0",
+  "project": "la_vendor",
+  "date": "2026-12-12T03:48:57.000+00:00"
+ },
+ "AU_LINUX_ANDROID_LA_AU.VENDOR.14.0.0.2.R1.11.00.00.1493.039": {
+  "tag": "AU_LINUX_ANDROID_LA_AU.VENDOR.14.0.0.2.R1.11.00.00.1493.039",
+  "project": "la_vendor",
+  "date": "2026-12-12T03:48:38.000+00:00"
+ },
  "LA.UM.9.15.2.c29-02700-KAMORTA.QISI14c26.0": {
   "tag": "LA.UM.9.15.2.c29-02700-KAMORTA.QISI14c26.0",
   "project": "la_vendor",
