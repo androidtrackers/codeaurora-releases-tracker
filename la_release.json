@@ -44839,6 +44839,16 @@
   "project": "la_system",
   "date": "2020-09-16T02:55:57.000-07:00"
  },
+ "LA.UM.9.14.1.c26-04000-QCM6490.QSSI13c29.0": {
+  "tag": "LA.UM.9.14.1.c26-04000-QCM6490.QSSI13c29.0",
+  "project": "la_vendor",
+  "date": "2026-12-14T03:10:48.000-08:00"
+ },
+ "AU_LINUX_ANDROID_LA.UM.9.14.1.C26.11.00.00.1313.040": {
+  "tag": "AU_LINUX_ANDROID_LA.UM.9.14.1.C26.11.00.00.1313.040",
+  "project": "la_vendor",
+  "date": "2026-12-14T02:56:07.000-08:00"
+ },
  "LA.VENDOR.16.2.13.r1-05200-DIVAR.QISI17.0": {
   "tag": "LA.VENDOR.16.2.13.r1-05200-DIVAR.QISI17.0",
   "project": "la_vendor",
