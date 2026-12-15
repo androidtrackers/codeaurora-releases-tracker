@@ -1,4 +1,14 @@
 {
+ "LA.AU.1.4.3.r2-01100-gen3meta.0": {
+  "tag": "LA.AU.1.4.3.r2-01100-gen3meta.0",
+  "project": "la_platform",
+  "date": "2026-12-15T07:06:01.000+00:00"
+ },
+ "AU_LINUX_ANDROID_LA.AU.1.4.3.R2.10.00.00.1222.011": {
+  "tag": "AU_LINUX_ANDROID_LA.AU.1.4.3.R2.10.00.00.1222.011",
+  "project": "la_platform",
+  "date": "2026-12-15T07:05:23.000+00:00"
+ },
  "studio-2026.2.3-rc02": {
   "tag": "studio-2026.2.3-rc02",
   "project": "la_platform",
