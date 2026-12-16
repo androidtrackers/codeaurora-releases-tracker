@@ -1,4 +1,19 @@
 {
+ "AU_LINUX_EMBEDDED_LY.AU.0.3.0_TARGET_ALL.01.832.096": {
+  "tag": "AU_LINUX_EMBEDDED_LY.AU.0.3.0_TARGET_ALL.01.832.096",
+  "project": "le_manifest",
+  "date": "2026-12-15T21:25:16.000-08:00"
+ },
+ "LE.VM.2.1.r1-21700-genericarmv8-64.0": {
+  "tag": "LE.VM.2.1.r1-21700-genericarmv8-64.0",
+  "project": "le_manifest",
+  "date": "2026-12-16T05:01:25.000+00:00"
+ },
+ "AU_LINUX_EMBEDDED_LE.VM.2.1.R1_TARGET_ALL.01.667.217": {
+  "tag": "AU_LINUX_EMBEDDED_LE.VM.2.1.R1_TARGET_ALL.01.667.217",
+  "project": "le_manifest",
+  "date": "2026-12-16T05:01:08.000+00:00"
+ },
  "LV.AU.0.5.1.r1-13400-qtiquingvm.0": {
   "tag": "LV.AU.0.5.1.r1-13400-qtiquingvm.0",
   "project": "le_manifest",
