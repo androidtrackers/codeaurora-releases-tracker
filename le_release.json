@@ -1,4 +1,14 @@
 {
+ "LV.AU.0.5.1.r1-13400-qtiquingvm.0": {
+  "tag": "LV.AU.0.5.1.r1-13400-qtiquingvm.0",
+  "project": "le_manifest",
+  "date": "2026-12-15T22:17:57.000+00:00"
+ },
+ "AU_LINUX_EMBEDDED_LV.AU.0.5.1.R1_TARGET_ALL.01.737.134": {
+  "tag": "AU_LINUX_EMBEDDED_LV.AU.0.5.1.R1_TARGET_ALL.01.737.134",
+  "project": "le_manifest",
+  "date": "2026-12-15T22:17:39.000+00:00"
+ },
  "AU_LINUX_EMBEDDED_LY.AU.0.3.0_TARGET_ALL.01.832.093": {
   "tag": "AU_LINUX_EMBEDDED_LY.AU.0.3.0_TARGET_ALL.01.832.093",
   "project": "le_manifest",
