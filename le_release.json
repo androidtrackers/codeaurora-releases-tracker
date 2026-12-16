@@ -1,4 +1,14 @@
 {
+ "LE.UM.11.3.1.r1-04400-sa535m-tele": {
+  "tag": "LE.UM.11.3.1.r1-04400-sa535m-tele",
+  "project": "le_manifest",
+  "date": "2026-12-16T11:36:03.000+00:00"
+ },
+ "AU_LINUX_EMBEDDED_LE.UM.11.3.1.R1_TARGET_ALL.01.807.044": {
+  "tag": "AU_LINUX_EMBEDDED_LE.UM.11.3.1.R1_TARGET_ALL.01.807.044",
+  "project": "le_manifest",
+  "date": "2026-12-16T11:35:46.000+00:00"
+ },
  "LE.VM.1.4.r1-00900-genericarmv8-64.0": {
   "tag": "LE.VM.1.4.r1-00900-genericarmv8-64.0",
   "project": "le_manifest",
