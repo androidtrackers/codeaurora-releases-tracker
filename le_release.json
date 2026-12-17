@@ -1,4 +1,9 @@
 {
+ "AU_LINUX_EMBEDDED_LE.UM.7.4.1.2.R1_TARGET_ALL.01.761.088": {
+  "tag": "AU_LINUX_EMBEDDED_LE.UM.7.4.1.2.R1_TARGET_ALL.01.761.088",
+  "project": "le_manifest",
+  "date": "2026-12-16T23:36:30.000-08:00"
+ },
  "LY.AU.0.1.1.c4-04700-gen5meta.0": {
   "tag": "LY.AU.0.1.1.c4-04700-gen5meta.0",
   "project": "le_manifest",
