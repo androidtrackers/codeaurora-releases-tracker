@@ -27004,6 +27004,11 @@
   "project": "la_platform",
   "date": "2011-09-29T09:03:59.000-07:00"
  },
+ "AU_LINUX_ANDROID_LA.QSSI.11.0.C37.11.00.00.1265.047": {
+  "tag": "AU_LINUX_ANDROID_LA.QSSI.11.0.C37.11.00.00.1265.047",
+  "project": "la_system",
+  "date": "2026-12-18T07:53:37.000-08:00"
+ },
  "LA.QISI.16.0.r1-06600-qssi.0": {
   "tag": "LA.QISI.16.0.r1-06600-qssi.0",
   "project": "la_system",
