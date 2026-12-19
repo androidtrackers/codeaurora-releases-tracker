@@ -1,4 +1,24 @@
 {
+ "studio-2026.3.2-alpha01": {
+  "tag": "studio-2026.3.2-alpha01",
+  "project": "la_platform",
+  "date": "2026-12-18T15:23:25.000-08:00"
+ },
+ "studio-2026.2.3-patch01": {
+  "tag": "studio-2026.2.3-patch01",
+  "project": "la_platform",
+  "date": "2026-12-18T15:12:06.000-08:00"
+ },
+ "studio-2026.2.3": {
+  "tag": "studio-2026.2.3",
+  "project": "la_platform",
+  "date": "2026-12-18T14:57:22.000-08:00"
+ },
+ "studio-2026.3.1-alpha03": {
+  "tag": "studio-2026.3.1-alpha03",
+  "project": "la_platform",
+  "date": "2026-12-18T14:54:13.000-08:00"
+ },
  "LA.AU.1.4.3.r2-01100-gen3meta.0": {
   "tag": "LA.AU.1.4.3.r2-01100-gen3meta.0",
   "project": "la_platform",
