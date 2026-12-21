@@ -27024,6 +27024,46 @@
   "project": "la_platform",
   "date": "2011-09-29T09:03:59.000-07:00"
  },
+ "LA.QSSI.14.0.c26-00200-qssi.0": {
+  "tag": "LA.QSSI.14.0.c26-00200-qssi.0",
+  "project": "la_system",
+  "date": "2026-12-21T05:12:45.000-08:00"
+ },
+ "LA.QSSI.11.0.c46-00200-qssi.0": {
+  "tag": "LA.QSSI.11.0.c46-00200-qssi.0",
+  "project": "la_system",
+  "date": "2026-12-21T04:57:36.000-08:00"
+ },
+ "AU_LINUX_ANDROID_LA.QSSI.14.0.C26.14.00.00.1462.002": {
+  "tag": "AU_LINUX_ANDROID_LA.QSSI.14.0.C26.14.00.00.1462.002",
+  "project": "la_system",
+  "date": "2026-12-21T04:50:18.000-08:00"
+ },
+ "AU_LINUX_ANDROID_LA.QSSI.11.0.C46.11.00.00.1461.002": {
+  "tag": "AU_LINUX_ANDROID_LA.QSSI.11.0.C46.11.00.00.1461.002",
+  "project": "la_system",
+  "date": "2026-12-21T04:39:49.000-08:00"
+ },
+ "LA.QSSI.11.0.c31-09400-qssi.0": {
+  "tag": "LA.QSSI.11.0.c31-09400-qssi.0",
+  "project": "la_system",
+  "date": "2026-12-21T04:36:41.000-08:00"
+ },
+ "LA.QSSI.12.0.c28-09900-qssi.0": {
+  "tag": "LA.QSSI.12.0.c28-09900-qssi.0",
+  "project": "la_system",
+  "date": "2026-12-21T04:30:10.000-08:00"
+ },
+ "AU_LINUX_ANDROID_LA.QSSI.11.0.C31.11.00.00.1108.094": {
+  "tag": "AU_LINUX_ANDROID_LA.QSSI.11.0.C31.11.00.00.1108.094",
+  "project": "la_system",
+  "date": "2026-12-21T04:06:57.000-08:00"
+ },
+ "AU_LINUX_ANDROID_LA.QSSI.12.0.C28.11.00.00.1107.099": {
+  "tag": "AU_LINUX_ANDROID_LA.QSSI.12.0.C28.11.00.00.1107.099",
+  "project": "la_system",
+  "date": "2026-12-21T04:01:37.000-08:00"
+ },
  "LA.QSSI.13.0.c28-05000-qssi.0": {
   "tag": "LA.QSSI.13.0.c28-05000-qssi.0",
   "project": "la_system",
