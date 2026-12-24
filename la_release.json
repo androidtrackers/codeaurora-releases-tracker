@@ -45159,6 +45159,16 @@
   "project": "la_system",
   "date": "2020-09-16T02:55:57.000-07:00"
  },
+ "LAW.VENDOR.14.1.r1-03100-KALPENI.QSSI16.0": {
+  "tag": "LAW.VENDOR.14.1.r1-03100-KALPENI.QSSI16.0",
+  "project": "la_vendor",
+  "date": "2026-12-24T04:42:19.000-08:00"
+ },
+ "AU_LINUX_ANDROID_LAW.VENDOR.14.1.R1.11.00.00.1540.031": {
+  "tag": "AU_LINUX_ANDROID_LAW.VENDOR.14.1.R1.11.00.00.1540.031",
+  "project": "la_vendor",
+  "date": "2026-12-24T04:27:52.000-08:00"
+ },
  "LA.VENDOR.16.2.8.r1-07700-LAHAINA.0": {
   "tag": "LA.VENDOR.16.2.8.r1-07700-LAHAINA.0",
   "project": "la_vendor",
