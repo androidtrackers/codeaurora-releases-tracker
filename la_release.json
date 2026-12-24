@@ -45159,6 +45159,16 @@
   "project": "la_system",
   "date": "2020-09-16T02:55:57.000-07:00"
  },
+ "LA.VENDOR.16.2.8.r1-07700-LAHAINA.0": {
+  "tag": "LA.VENDOR.16.2.8.r1-07700-LAHAINA.0",
+  "project": "la_vendor",
+  "date": "2026-12-24T03:11:39.000-08:00"
+ },
+ "AU_LINUX_ANDROID_LA.VENDOR.16.2.8.R1.11.00.00.1525.077": {
+  "tag": "AU_LINUX_ANDROID_LA.VENDOR.16.2.8.R1.11.00.00.1525.077",
+  "project": "la_vendor",
+  "date": "2026-12-24T02:55:20.000-08:00"
+ },
  "LA.VENDOR.15.4.8.r1-02100-QCS8250.QISI17.0": {
   "tag": "LA.VENDOR.15.4.8.r1-02100-QCS8250.QISI17.0",
   "project": "la_vendor",
