@@ -45159,6 +45159,16 @@
   "project": "la_system",
   "date": "2020-09-16T02:55:57.000-07:00"
  },
+ "AU_LINUX_ANDROID_LA.VENDOR.16.2.0.R5.11.00.00.1476.033": {
+  "tag": "AU_LINUX_ANDROID_LA.VENDOR.16.2.0.R5.11.00.00.1476.033",
+  "project": "la_vendor",
+  "date": "2026-12-24T20:42:16.000+00:00"
+ },
+ "LA.VENDOR.16.2.0.r5-03300-kaanapali.0": {
+  "tag": "LA.VENDOR.16.2.0.r5-03300-kaanapali.0",
+  "project": "la_vendor",
+  "date": "2026-12-24T20:41:57.000+00:00"
+ },
  "LA.VENDOR.16.2.6.r1-13900-kaanapali.0": {
   "tag": "LA.VENDOR.16.2.6.r1-13900-kaanapali.0",
   "project": "la_vendor",
