@@ -1,4 +1,14 @@
 {
+ "LV.AU.0.5.0.r1-07500-qtiquingvm.0": {
+  "tag": "LV.AU.0.5.0.r1-07500-qtiquingvm.0",
+  "project": "le_manifest",
+  "date": "2026-12-25T02:25:37.000+00:00"
+ },
+ "AU_LINUX_EMBEDDED_LV.AU.0.5.0.R1_TARGET_ALL.01.673.075": {
+  "tag": "AU_LINUX_EMBEDDED_LV.AU.0.5.0.R1_TARGET_ALL.01.673.075",
+  "project": "le_manifest",
+  "date": "2026-12-25T02:25:21.000+00:00"
+ },
  "PRPL.PRODUCT.2.0.r1-06700-sdx85.0": {
   "tag": "PRPL.PRODUCT.2.0.r1-06700-sdx85.0",
   "project": "le_manifest",
