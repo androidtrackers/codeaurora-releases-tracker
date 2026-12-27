@@ -1,4 +1,14 @@
 {
+ "LE.UM.6.3.3.r6-01600-genericarmv8-64.0": {
+  "tag": "LE.UM.6.3.3.r6-01600-genericarmv8-64.0",
+  "project": "le_manifest",
+  "date": "2026-12-27T17:21:12.000+00:00"
+ },
+ "AU_LINUX_EMBEDDED_LE.UM.6.3.3.R6_TARGET_ALL.01.804.016": {
+  "tag": "AU_LINUX_EMBEDDED_LE.UM.6.3.3.R6_TARGET_ALL.01.804.016",
+  "project": "le_manifest",
+  "date": "2026-12-27T17:20:56.000+00:00"
+ },
  "LV.AU.0.5.1.r3-06600-qtiquingvm.0": {
   "tag": "LV.AU.0.5.1.r3-06600-qtiquingvm.0",
   "project": "le_manifest",
