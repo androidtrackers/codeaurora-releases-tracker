@@ -1,4 +1,24 @@
 {
+ "LE.UM.7.1.1.r1-22700-LASSEN.0": {
+  "tag": "LE.UM.7.1.1.r1-22700-LASSEN.0",
+  "project": "le_manifest",
+  "date": "2026-12-29T09:22:45.000+00:00"
+ },
+ "AU_LINUX_EMBEDDED_LE.UM.7.1.1.R1_TARGET_ALL.01.484.227": {
+  "tag": "AU_LINUX_EMBEDDED_LE.UM.7.1.1.R1_TARGET_ALL.01.484.227",
+  "project": "le_manifest",
+  "date": "2026-12-29T09:22:29.000+00:00"
+ },
+ "LE.LNXHOSTSW.2.0-59200-LNXHOSTSW.0": {
+  "tag": "LE.LNXHOSTSW.2.0-59200-LNXHOSTSW.0",
+  "project": "le_manifest",
+  "date": "2026-12-29T09:22:14.000+00:00"
+ },
+ "AU_LINUX_EMBEDDED_LE.LNXHOSTSW.2.0_TARGET_ALL.01.404.592": {
+  "tag": "AU_LINUX_EMBEDDED_LE.LNXHOSTSW.2.0_TARGET_ALL.01.404.592",
+  "project": "le_manifest",
+  "date": "2026-12-29T09:21:59.000+00:00"
+ },
  "LE.UM.7.4.1.1.c9-01900-sa525m-tele": {
   "tag": "LE.UM.7.4.1.1.c9-01900-sa525m-tele",
   "project": "le_manifest",
