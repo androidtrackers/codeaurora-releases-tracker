@@ -1,4 +1,14 @@
 {
+ "CHSS.LNX_FSL.5.3.r2-01700-QCAAUTOHOSTHZ": {
+  "tag": "CHSS.LNX_FSL.5.3.r2-01700-QCAAUTOHOSTHZ",
+  "project": "le_manifest",
+  "date": "2026-12-30T00:38:55.000-08:00"
+ },
+ "AU_LINUX_EMBEDDED_CHSS.LNX_FSL.5.3.R2_TARGET_ALL.01.856.017": {
+  "tag": "AU_LINUX_EMBEDDED_CHSS.LNX_FSL.5.3.R2_TARGET_ALL.01.856.017",
+  "project": "le_manifest",
+  "date": "2026-12-30T00:25:25.000-08:00"
+ },
  "LE.UM.7.1.1.r1-22700-LASSEN.0": {
   "tag": "LE.UM.7.1.1.r1-22700-LASSEN.0",
   "project": "le_manifest",
